@@ -1,0 +1,17 @@
+1. Idea of project
+- Device that will have temperature sensor, collect and display it onto LED7
+
+2. Target of product
+- Use the RPi platform
+- Just RUNNING 
+==> To get on well with simple driver and use RPi platform for IOT
+
+3. Specification of Hardware
+- RPi kit
+- Temperature sensor
+- LED7 to display 
+
+4. Software feature
+- Display: 5s will automatically collect again temperature and display it on LED
+
+5. Planning
